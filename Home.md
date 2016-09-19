@@ -16,7 +16,7 @@ It contains the following components:
 
 * audit - dump most important info about request and response into audit.log in JSON format. Also, there is a full audit handler to dump everything regarding to request and response.
 
-* info - a handler that injects an endpoint /server/info that can out all plugged in component on the server and configuration of each component.
+* [info](https://github.com/networknt/undertow-server/wiki/Info) - a handler that injects an endpoint /server/info that can out all plugged in component on the server and configuration of each component.
 
 * mask - used to mask sensitive info before logging to audit.log or server.log
 
