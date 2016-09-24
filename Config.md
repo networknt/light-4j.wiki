@@ -1,4 +1,3 @@
-# Config
 A configuration module that supports externalized config in official standalone deployment or docker container
 
 ## Introduction
@@ -75,5 +74,20 @@ Config will also be loaded from class path of the application and this is mainly
 
 For official runtime environment, config files should be externalized to a separate folder outside of the package by a system property "undertow-server-config-dir". You can start the server with a "-Dundertow-server-config-dir=/config" option and put all your files into /config. Once in docker image, it can be mapped to a host volume with -v /etc/undertow:/config in docker run command.
 
-## Externalize
+Given above explanation, the loading sequence is:
 
+1. System property "undertow-server-config-dir" specified directory
+2. Class Path
+3. Application resources/config folder
+4. Module resources/config folder
+
+## Example
+
+```
+    static final Map<String, Object> config = Config.getInstance().getJsonMapConfig(JwtHelper.SECURITY_CONFIG);
+```
+
+```
+        ValidatorConfig config = (ValidatorConfig)Config.getInstance().getJsonObjectConfig(CONFIG_NAME, ValidatorConfig.class);
+
+```
