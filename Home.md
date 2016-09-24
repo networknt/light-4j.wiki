@@ -8,6 +8,8 @@ It contains the following components:
 
 * security - oauth2 jwt token verification and mock token generation. Also, there is an testing OAuth2 server released [here](https://github.com/networknt/undertow-server-oauth2)
 
+* [config](https://github.com/networknt/undertow-server/wiki/Config) - A module that supports externalized configuration for standalone application and docker container.
+
 * utility - utility classes that are shared between modules.
 
 * client - wrapper of apache HttpClient and HttpAsyncClient. support automatically cache and renew client credentials jwt token
