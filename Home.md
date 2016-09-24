@@ -22,6 +22,8 @@ It contains the following components:
 
 * mask - used to mask sensitive info before logging to audit.log or server.log
 
+* status - used to model error http response and assist production monitoring with unique error code.
+
 * swagger-codegen - a [generator](https://github.com/networknt/swagger-codegen) that generates the routing handlers and running API application with swagger spec. 
 
 # Getting started
