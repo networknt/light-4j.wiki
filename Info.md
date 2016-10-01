@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Almost every module in undertow-server has a configuration file that can be externalized with default can be in the module itself or the API build config folder. In order to give an overview of the API runtime, system properties, specification as well as configurations, there is a special endpoint /server/info is injected into the  routing during server start up. 
+Almost every module in undertow-server has a configuration file that can be externalized with default can be in the module itself or the API implementation config folder. In order to give an overview of the server runtime, system properties, specification as well as configurations for each enabled modules, there is a special handler that can be included in your swagger specification.
 
 ## Configuration
 
