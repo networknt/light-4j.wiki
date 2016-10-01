@@ -14,11 +14,11 @@ info.json
 }
 ```
 
-This endpoint is only injected when enableServerInfo = true. 
+Unlike other modules, server info handler is not plugin into the handler chain during server start up. It should be part of the swagger specification and route to this handler in the routing handler. If enableServerInfo is false, then an error message will returned with ERR10013 - SERVER_INFO_DISABLED. 
 
-## Swagger patching
+## Swagger
 
-The entire server is driven by swagger.json in config folder and there is validation for the request against swagger done automatically before routing handlers are reached. In order to pass validation for /server/info, the in memory swagger model needs to be patched to add one more path with a get operation. In the future, scope should be added in order to protect this endpoint.
+Along with other endpoints/paths defined in the swagger specification, an extra endpoint should be added with special oauth2 scope for this handler. It is recommended to use /server/info so that some automatic tool or API portal server can access to it in a standard way. 
 
 ## Extension
 
