@@ -59,6 +59,14 @@ Jackson Perf 503
 ToString Perf 65
 
 ```
+# Error code range allocation
+The error code prefixed with ERR with another 5 digits so that it can be easily scanned in log files. Also, certain error code can be used to trigger an alert such as email or pager notification on system wide issues.
+
+In order to make sure there is no conflict for error code allocation between teams, here is the rule
+
+10000-19999 reserved for the framework/system.
+20000-29999 common error codes within your business domain.
+90000-99999 customize error code that cannot be found in common range.
 
 # Send the JSON as response
 
