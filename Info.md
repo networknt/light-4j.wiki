@@ -1,5 +1,3 @@
-# Info
-
 ## Introduction
 
 Almost every module in undertow-server has a configuration file that can be externalized with default can be in the module itself or the API implementation config folder. In order to give an overview of the server runtime, system properties, specification as well as configurations for each enabled modules, there is a special handler that can be included in your swagger specification.
@@ -18,11 +16,11 @@ Unlike other modules, server info handler is not plugin into the handler chain d
 
 ## Swagger
 
-Along with other endpoints/paths defined in the swagger specification, an extra endpoint should be added with special oauth2 scope for this handler. It is recommended to use /server/info so that some automatic tool or API portal server can access to it in a standard way. 
+Along with other endpoints/paths defined in the swagger specification, an extra endpoint should be added with special oauth2 scope for this handler. It is recommended to use /basePath/server/info so that some automatic tool or API portal server can access to it in a standard way. 
 
 ## Extension
 
-For other contributed modules or API application specific modules, please following the following guideline to register your module in /server/info endpoint.
+For other contributed modules or API application specific modules, please following the following guideline to register your module in /basePath/server/info endpoint.
 
 For handlers, it is registered when injecting into the handler chain during server start up. 
 For other utilities, it should have a static block to register itself during server start up. 
