@@ -43,6 +43,12 @@ To construct the object from this config
     Status status = new Status(STATUS_METHOD_NOT_ALLOWED);
 
 ```
+To construct the object with arguments to have a description with context information.
+
+```
+   return new Status("ERR11000", queryParameter.getName(), swaggerOperation.getPathString().original());
+
+```
 
 # Convert to JSON response. 
 
